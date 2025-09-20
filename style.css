@@ -1,0 +1,73 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  margin: 20px;
+  background: rgb(230, 244, 222);
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.controls input,
+.controls select {
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.summary {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.countries {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.card img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+
+  gap: 10px;
+}
+
+.pagination button {
+  padding: 8px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  cursor: not-allowed;
+}
